@@ -46,6 +46,7 @@ The following parameters are available in the `puppetboard` class:
 * [`homedir`](#-puppetboard--homedir)
 * [`group`](#-puppetboard--group)
 * [`groups`](#-puppetboard--groups)
+* [`graph_facts`](#-puppetboard--graph_facts)
 * [`basedir`](#-puppetboard--basedir)
 * [`git_source`](#-puppetboard--git_source)
 * [`puppetdb_host`](#-puppetboard--puppetdb_host)
@@ -123,6 +124,14 @@ Default value: `'puppetboard'`
 Data type: `Optional[Variant[String[1], Array[String[1]]]]`
 
 additional groups for the user that runs puppetboard
+
+Default value: `undef`
+
+##### <a name="-puppetboard--graph_facts"></a>`graph_facts`
+
+Data type: `Optional[Variant[String[1], Array[String[1]]]]`
+
+Array of puppet facts to graph (pie/bar chart).
 
 Default value: `undef`
 
